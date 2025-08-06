@@ -1,3 +1,73 @@
 <resources>
     <string name="app_name">HoangTranLab122</string>
+    <string name="content_contacts_people">content://contacts/people/</string>
+    <string name="enter_course_name">Enter course Name</string>
+    <string name="enter_course_description">Enter course Description</string>
+    <string name="delete">Delete</string>
+    <string name="add">Add</string>
+    <string name="name_id">Chi Phuc Nguyen N01651670</string>
+    <string name="course_name">Course Name</string>
+    <string name="course_description">Course Description</string>
+    <string name="courses">courses</string>
+    <string name="course_added_successfully">Course added successfully.</string>
+    <string name="failed_to_add_course">Failed to add course.</string>
+    <string name="failed_to_generate_id">Failed to generate id</string>
+    <string name="no_data_to_delete">No data to delete</string>
+    <string name="data_deleted">Data deleted</string>
+    <string name="failed_to_delete_data">Failed to delete data.</string>
+    <string name="invalid_position">Invalid position</string>
+    <string name="record_deleted_successfully">Record deleted successfully.</string>
+    <string name="failed_to_delete_record">Failed to delete record.</string>
+    <string name="course_id_is_null">Course ID is null</string>
+    <string name="failed_to_load_data">Failed to load data.</string>
+    <string name="field_cannot_be_empty">Field cannot be empty.</string>
+    <string name="invalid_course_name_format">Invalid course name format.</string>
+    <string name="select_url_from_list">Select URL from list</string>
+    <string name="file_android_asset_welcome_html">file:///android_asset/welcome.html</string>
+    <string name="myname">"Chi Phuc Nguyen: "</string>
+    <string name="humber_college">Humber College</string>
+    <string name="brampton_chi">Brampton - Chi</string>
+    <string name="chi_phuc_nguyen">Chi Phuc Nguyen</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="ngu22yenfragment">Ngu22yenFragment</string>
+    <string name="geocoder_failed">"Geocoder failed: "</string>
+    <string name="location_channel">location_channel</string>
+    <string name="location_updates">Location Updates</string>
+    <string name="address_change">Address Change</string>
+    <string name="can_not_be_empty">can not be empty</string>
+    <string name="must_be_10_digits">must be 10 digits</string>
+    <string name="sms_sent_successfully">SMS sent successfully</string>
+    <string name="sms_failed">"SMS failed: "</string>
+    <string name="sms_sent">SMS_SENT</string>
+    <string name="sms_delivered">SMS_DELIVERED</string>
+    <string name="permission_denied_to_send_sms">Permission denied to send SMS</string>
+    <string name="contact">Contact</string>
+    <string name="chi_phuc">Chi Phuc</string>
+    <string name="nguyen">Nguyen</string>
+    <string name="enter_phone_number">Enter phone number</string>
+    <string name="enter_message">Enter message</string>
+    <string name="send_sms">Send SMS</string>
+    <string name="embed_web_sites">Embed web sites</string>
+    <string name="Firstname">Chi Phuc</string>
+    <string name="nguyen1">Nguyen</string>
+    <string name="fragment3">N01651670</string>
+    <string name="cpn">CPN</string>
+    <string name="notification_permission_granted">Notification permission granted</string>
+    <string name="notification_permission_denied">Notification permission denied</string>
+    <string name="notification_permission_required_to_show_address_updates">Notification permission required to show address updates</string>
+    <string-array name="website_names">
+        <item>Select URL from list</item>
+        <item>YouTube</item>
+        <item>MyHumber</item>
+        <item>NASA</item>
+        <item>Wikipedia</item>
+    </string-array>
+
+    <string-array name="website_urls">
+        <item>file:///android_asset/welcome.html</item>
+        <item>https://www.youtube.com</item>
+        <item>https://humber.ca/myhumber/</item>
+        <item>https://www.nasa.gov</item>
+        <item>https://www.wikipedia.org/</item>
+    </string-array>
 </resources>
