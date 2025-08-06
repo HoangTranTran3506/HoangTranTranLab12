@@ -20,4 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "HoangTranLab122"
-include ':app'
+include ':HoangTranModule12'
