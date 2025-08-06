@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'hoangtran.tran.n01613506'
+    namespace 'hoangtran.tran.n01613506.lab12'
     compileSdk 35
 
     defaultConfig {
-        applicationId "hoangtran.tran.n01613506"
+        applicationId "hoangtran.tran.n01613506.lab12"
         minSdk 30
         targetSdk 35
         versionCode 1
