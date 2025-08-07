@@ -44,7 +44,7 @@ public class TranActivity12 extends AppCompatActivity {
                             tab.setIcon(R.drawable.ic_home);
                             break;
                         case 1:
-                            tab.setText(R.string.nguyen1);
+                            tab.setText(R.string.tran1);
                             tab.setIcon(R.drawable.cart);
                             break;
                         case 2:
@@ -52,7 +52,7 @@ public class TranActivity12 extends AppCompatActivity {
                             tab.setIcon(R.drawable.truck_icon);
                             break;
                         case 3:
-                            tab.setText(R.string.cpn);
+                            tab.setText(R.string.htt);
                             tab.setIcon(R.drawable.message);
                             break;
                     }

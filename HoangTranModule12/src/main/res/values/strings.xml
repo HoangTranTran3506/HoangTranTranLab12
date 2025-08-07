@@ -5,7 +5,7 @@
     <string name="enter_course_description">Enter course Description</string>
     <string name="delete">Delete</string>
     <string name="add">Add</string>
-    <string name="name_id">Chi Phuc Nguyen N01651670</string>
+    <string name="name_id">Hoang Tran Tran - N01613506</string>
     <string name="course_name">Course Name</string>
     <string name="course_description">Course Description</string>
     <string name="courses">courses</string>
@@ -24,12 +24,12 @@
     <string name="invalid_course_name_format">Invalid course name format.</string>
     <string name="select_url_from_list">Select URL from list</string>
     <string name="file_android_asset_welcome_html">file:///android_asset/welcome.html</string>
-    <string name="myname">"Chi Phuc Nguyen: "</string>
+    <string name="myname">"Hoang Tran Tran: "</string>
     <string name="humber_college">Humber College</string>
-    <string name="brampton_chi">Brampton - Chi</string>
-    <string name="chi_phuc_nguyen">Chi Phuc Nguyen</string>
+    <string name="brampton_chi">Brampton - Hoang</string>
+    <string name="full_name">Hoang Tran Tran</string>
     <string name="dismiss">Dismiss</string>
-    <string name="ngu22yenfragment">Ngu22yenFragment</string>
+    <string name="tr22anFragment">Tr22nFragment</string>
     <string name="geocoder_failed">"Geocoder failed: "</string>
     <string name="location_channel">location_channel</string>
     <string name="location_updates">Location Updates</string>
@@ -42,16 +42,16 @@
     <string name="sms_delivered">SMS_DELIVERED</string>
     <string name="permission_denied_to_send_sms">Permission denied to send SMS</string>
     <string name="contact">Contact</string>
-    <string name="chi_phuc">Chi Phuc</string>
-    <string name="nguyen">Nguyen</string>
+    <string name="name">Hoang Tran</string>
+    <string name="tran">Tran</string>
     <string name="enter_phone_number">Enter phone number</string>
     <string name="enter_message">Enter message</string>
     <string name="send_sms">Send SMS</string>
     <string name="embed_web_sites">Embed web sites</string>
-    <string name="Firstname">Chi Phuc</string>
-    <string name="nguyen1">Nguyen</string>
-    <string name="fragment3">N01651670</string>
-    <string name="cpn">CPN</string>
+    <string name="Firstname">Hoang Tran</string>
+    <string name="tran1">Tran</string>
+    <string name="fragment3">N01613506</string>
+    <string name="htt">HTT</string>
     <string name="notification_permission_granted">Notification permission granted</string>
     <string name="notification_permission_denied">Notification permission denied</string>
     <string name="notification_permission_required_to_show_address_updates">Notification permission required to show address updates</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string-array name="website_urls">
-        <item>file:///android_res/raw/welcome.html</item>
+        <item>file:///android_asset/welcome.html</item>
         <item>https://www.youtube.com</item>
         <item>https://humber.ca/myhumber/</item>
         <item>https://www.nasa.gov</item>

@@ -82,7 +82,7 @@ public class Tra22nFragment extends Fragment {
 
                         Marker marker = mMap.addMarker(new MarkerOptions()
                                 .position(latLng)
-                                .title(getString(R.string.chi_phuc_nguyen))
+                                .title(getString(R.string.full_name))
                                 .snippet(location));
 
                         if (marker != null) {
@@ -100,7 +100,7 @@ public class Tra22nFragment extends Fragment {
                         sendNotification(location);
                     }
                 } catch (IOException e) {
-                    Log.e(getString(R.string.ngu22yenfragment), getString(R.string.geocoder_failed), e);
+                    Log.e(getString(R.string.tr22anFragment), getString(R.string.geocoder_failed), e);
                 }
             });
         }
