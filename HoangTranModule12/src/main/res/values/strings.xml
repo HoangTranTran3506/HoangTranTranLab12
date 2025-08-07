@@ -1,3 +1,4 @@
+<!-- Student Name: Hoang Tran Tran      Student ID: n01613506 -->
 <resources>
     <string name="app_name">HoangTranLab122</string>
     <string name="content_contacts_people">content://contacts/people/</string>
@@ -70,4 +71,10 @@
         <item>https://www.nasa.gov</item>
         <item>https://www.wikipedia.org/</item>
     </string-array>
+    <string name="Name">Name</string>
+    <string name="Phone">Phone</string>
+    <string name="OK">OK</string>
+    <string name="not_found">No contact founds</string>
+    <string name="contact_per_denied">Contact Permission denied</string>
+
 </resources>

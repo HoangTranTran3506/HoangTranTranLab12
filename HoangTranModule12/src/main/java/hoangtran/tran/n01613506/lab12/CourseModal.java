@@ -1,3 +1,4 @@
+// Hoang Tran Tran - N01613506
 package hoangtran.tran.n01613506.lab12;
 public class CourseModal {
     private String id;

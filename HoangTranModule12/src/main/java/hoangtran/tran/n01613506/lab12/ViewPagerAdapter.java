@@ -1,3 +1,4 @@
+// Hoang Tran Tran - N01613506
 package hoangtran.tran.n01613506.lab12;
 
 import androidx.fragment.app.Fragment;
@@ -17,6 +18,7 @@ public class ViewPagerAdapter extends FragmentStateAdapter {
 
     @Override
     public Fragment createFragment(int position) {
+        
         return fragmentList.get(position);
     }
 

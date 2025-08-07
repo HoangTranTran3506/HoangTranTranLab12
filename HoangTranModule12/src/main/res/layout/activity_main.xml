@@ -8,6 +8,7 @@
         android:id="@+id/hoa_toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
+        android:layout_marginTop="30dp"
         android:background="?attr/colorPrimary"
         android:theme="@style/ThemeOverlay.Material3.ActionBar"
         app:title="TabsLayout"
@@ -15,22 +16,25 @@
 
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/hoa_tabLayout"
+        style="@style/TabLayoutTextStyle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_below="@id/hoa_toolbar"
-        app:tabTextColor="@color/tab_icon_color"
-        app:tabSelectedTextColor="@android:color/holo_red_dark"
+        android:layout_marginTop="10dp"
+        app:tabBackground="@drawable/tab_background_selector"
         app:tabIconTint="@color/tab_icon_color"
-        app:tabSelectedTextAppearance="@style/TabLayoutTextStyle"
         app:tabIndicatorColor="@color/tabIndicatorColor"
         app:tabIndicatorFullWidth="true"
-        style="@style/TabLayoutTextStyle"
-        app:tabBackground="@drawable/tab_background_selector" />
+        app:tabSelectedTextAppearance="@style/TabLayoutTextStyle"
+        app:tabSelectedTextColor="@android:color/holo_red_dark"
+        app:tabTextColor="@color/tab_icon_color" />
 
     <androidx.viewpager2.widget.ViewPager2
         android:id="@+id/hoa_viewPager"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_below="@id/hoa_tabLayout"
-        android:layout_alignParentBottom="true" />
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="1dp"
+        android:layout_marginBottom="-1dp" />
 </RelativeLayout>
