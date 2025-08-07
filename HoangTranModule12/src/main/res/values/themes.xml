@@ -5,7 +5,14 @@
         <item name="colorAccent">@color/colorAccent</item>
     </style>
 
-    <style name="Theme.HoangTranLab122" parent="Base.Theme.HoangTranLab122" />
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="Theme.TabsLayout" parent="Base.Theme.HoangTranLab122" />
 
     <style name="TabLayoutTextStyle" parent="TextAppearance.Design.Tab">
         <item name="android:textStyle">bold</item>
