@@ -64,7 +64,7 @@
     </string-array>
 
     <string-array name="website_urls">
-        <item>file:///android_asset/welcome.html</item>
+        <item>file:///android_res/raw/welcome.html</item>
         <item>https://www.youtube.com</item>
         <item>https://humber.ca/myhumber/</item>
         <item>https://www.nasa.gov</item>
