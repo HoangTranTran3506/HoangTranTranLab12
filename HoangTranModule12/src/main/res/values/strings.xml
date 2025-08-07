@@ -71,8 +71,8 @@
         <item>https://www.nasa.gov</item>
         <item>https://www.wikipedia.org/</item>
     </string-array>
-    <string name="Name">Name</string>
-    <string name="Phone">Phone</string>
+    <string name="Name">Name: </string>
+    <string name="Phone">\nPhone:</string>
     <string name="OK">OK</string>
     <string name="not_found">No contact founds</string>
     <string name="contact_per_denied">Contact Permission denied</string>

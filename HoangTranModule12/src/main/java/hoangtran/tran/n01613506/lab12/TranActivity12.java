@@ -126,14 +126,15 @@ public class TranActivity12 extends AppCompatActivity {
             AlertDialog dialog = new AlertDialog.Builder(this).create();
 
             TextView msg = new TextView(this);
-            msg.setText("Name: " + name + "\nPhone: " + phone);
+            msg.setText(getString(R.string.Name) + name + getString(R.string.Phone) + phone);
+
             msg.setPadding(50, 50, 50, 50);
             msg.setTextSize(18);
             msg.setTextColor(Color.BLACK);
             msg.setBackgroundColor(Color.GREEN);
 
             dialog.setView(msg);
-            dialog.setButton(AlertDialog.BUTTON_POSITIVE, "OK", (d, w) -> d.dismiss());
+            dialog.setButton(AlertDialog.BUTTON_POSITIVE, getString(R.string.OK), (d, w) -> d.dismiss());
             dialog.show();
         } else {
             Toast.makeText(this, "No contacts found", Toast.LENGTH_SHORT).show();
@@ -150,7 +151,7 @@ public class TranActivity12 extends AppCompatActivity {
             if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
                 showFirstContact();
             } else {
-                Toast.makeText(this, "Contact permission denied", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, getString(R.string.contact_per_denied), Toast.LENGTH_SHORT).show();
             }
         }
     }
