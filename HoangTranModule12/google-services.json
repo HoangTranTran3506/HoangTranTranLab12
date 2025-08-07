@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333314524164",
+    "project_id": "hoangtranlab122",
+    "storage_bucket": "hoangtranlab122.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333314524164:android:3e3f20528f52b4ec3a6151",
+        "android_client_info": {
+          "package_name": "hoangtran.tran.n01613506.lab12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDotlbUY6eNJveEpbuVQ5IJ4PJ4NHq7jrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
