@@ -1,0 +1,80 @@
+<!-- Student Name: Hoang Tran Tran      Student ID: n01613506 -->
+<resources>
+    <string name="app_name">HoangTranLab122</string>
+    <string name="content_contacts_people">content://contacts/people/</string>
+    <string name="enter_course_name">Entrez le nom du cours</string>
+    <string name="enter_course_description">Entrez la description du cours</string>
+    <string name="delete">Supprimer</string>
+    <string name="add">Ajouter</string>
+    <string name="name_id">Chi Phuc Nguyen N01651670</string>
+    <string name="course_name">Nom du cours</string>
+    <string name="course_description">Description du cours</string>
+    <string name="courses">cours</string>
+    <string name="course_added_successfully">Cours ajouté avec succès.</string>
+    <string name="failed_to_add_course">Échec de lajout du cours.</string>
+    <string name="failed_to_generate_id">Échec de la génération de lidentifiant</string>
+    <string name="no_data_to_delete">Aucune donnée à supprimer</string>
+    <string name="data_deleted">Données supprimées</string>
+    <string name="failed_to_delete_data">Échec de la suppression des données.</string>
+    <string name="invalid_position">Position invalide</string>
+    <string name="record_deleted_successfully">Enregistrement supprimé avec succès.</string>
+    <string name="failed_to_delete_record">Échec de la suppression de lenregistrement.</string>
+    <string name="course_id_is_null">Lidentifiant du cours est nul</string>
+    <string name="failed_to_load_data">Échec du chargement des données.</string>
+    <string name="field_cannot_be_empty">Le champ ne peut pas être vide.</string>
+    <string name="invalid_course_name_format">Format du nom du cours invalide.</string>
+    <string name="select_url_from_list">Sélectionnez une URL dans la liste</string>
+    <string name="file_android_asset_welcome_html">file:///android_asset/welcome.html</string>
+    <string name="myname">"Hoang Tran Tran: : "</string>
+    <string name="humber_college">Collège Humber</string>
+    <string name="brampton_chi">Brampton - Hoang</string>
+    <string name="full_name">Hoang Tran Tran</string>
+    <string name="dismiss">Fermer</string>
+    <string name="tr22anFragment">Tr22nFragment</string>
+    <string name="geocoder_failed">"Échec du géocodeur : "</string>
+    <string name="location_channel">canal_de_localisation</string>
+    <string name="location_updates">Mises à jour de localisation</string>
+    <string name="address_change">Changement dadresse</string>
+    <string name="can_not_be_empty">ne peut pas être vide</string>
+    <string name="must_be_10_digits">doit contenir 10 chiffres</string>
+    <string name="sms_sent_successfully">SMS envoyé avec succès</string>
+    <string name="sms_failed">"Échec de l'envoi du SMS : "</string>
+    <string name="sms_sent">SMS_ENVOYÉ</string>
+    <string name="sms_delivered">SMS_LIVRÉ</string>
+    <string name="permission_denied_to_send_sms">Permission refusée pour envoyer des SMS</string>
+    <string name="contact">Contact</string>
+    <string name="name">Hoang Tran</string>
+    <string name="tran">Tran</string>
+    <string name="enter_phone_number">Entrez le numéro de téléphone</string>
+    <string name="enter_message">Entrez le message</string>
+    <string name="send_sms">Envoyer un SMS</string>
+    <string name="embed_web_sites">Sites Web intégrés</string>
+    <string name="Firstname">Hoang Tran</string>
+    <string name="tran1">Tran</string>
+    <string name="fragment3">N01651670</string>
+    <string name="htt">HTT</string>
+    <string name="notification_permission_granted">Permission de notification accordée</string>
+    <string name="notification_permission_denied">Permission de notification refusée</string>
+    <string name="notification_permission_required_to_show_address_updates">Permission de notification requise pour afficher les mises à jour dadresse</string>
+
+    <string-array name="website_names">
+        <item>Sélectionnez une URL dans la liste</item>
+        <item>YouTube</item>
+        <item>MyHumber</item>
+        <item>NASA</item>
+        <item>Wikipédia</item>
+    </string-array>
+
+    <string-array name="website_urls">
+        <item>file:///android_asset/welcome.html</item>
+        <item>https://www.youtube.com</item>
+        <item>https://humber.ca/myhumber/</item>
+        <item>https://www.nasa.gov</item>
+        <item>https://www.wikipedia.org/</item>
+    </string-array>
+    <string name="Name">Name</string>
+    <string name="Phone">Phone</string>
+    <string name="OK">OK</string>
+    <string name="not_found">No contact founds</string>
+    <string name="contact_per_denied">Contact Permission denied</string>
+</resources>
