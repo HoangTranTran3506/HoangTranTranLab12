@@ -58,4 +58,19 @@ public class TranActivity12 extends AppCompatActivity {
                     }
                 }).attach();
     }
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.main_menu, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        if (item.getItemId() == R.id.action_contacts) {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.content_contacts_people)));
+            startActivity(intent);
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
+    }
 }
