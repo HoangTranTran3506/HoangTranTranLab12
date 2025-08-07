@@ -9,7 +9,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:layout_marginTop="30dp"
-        android:background="?attr/colorPrimary"
+        android:background="@color/blue"
         android:theme="@style/ThemeOverlay.Material3.ActionBar"
         app:title="TabsLayout"
         app:titleTextColor="@color/white" />
