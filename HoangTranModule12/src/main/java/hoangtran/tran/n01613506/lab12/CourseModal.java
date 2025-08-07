@@ -1,4 +1,3 @@
-//Student Name: Chi Phuc Nguyen      Student ID: n01651670
 package hoangtran.tran.n01613506.lab12;
 public class CourseModal {
     private String id;
